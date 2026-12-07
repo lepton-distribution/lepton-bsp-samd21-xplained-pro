@@ -1,7 +1,7 @@
 {
   "nom": "samd21-xplained-pro",
   "type": "bsp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Carte SAMD21 Xplained Pro (ATSAMD21J18A, Cortex-M0+ r0p1, 256 Ko / 32 Ko) : DFLL 48 MHz sur quartz 32,768 kHz ; SERCOM3 en USART console ttys3 (EDBG) ; sans réseau.",
   "destination": "kernel/dev/bsp/samd21-xplained-pro",
   "bibliotheque": "bsp",
@@ -16,6 +16,9 @@
   ],
   "openocd": [
     "debug/openocd-samd21-xplained-pro.cfg"
+  ],
+  "openocd_cible": [
+    "debug/openocd-samd21-xplained-pro-cible.cfg"
   ],
   "sonde": "cmsis-dap",
   "svd": {
